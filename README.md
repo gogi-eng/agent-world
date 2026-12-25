@@ -28,7 +28,7 @@ trading skeleton with institutional risk management.
 
 ## Checkout
 
-Sales flow: Telegram bot `@Taro_quantum_deal_bot` → USDT (ERC-20) payment →
+Sales flow: Telegram bot `@Labuh25Bot` → USDT (ERC-20) payment →
 on-chain verification → license key + download.
 
 ## Legal

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AGENT WORLD — Institutional-Grade Bybit Trading Bot (Telegram Control)</title>
+  <meta name="description" content="Production-ready multi-agent infrastructure for Bybit perpetual futures with full Telegram control, GARCH position sizing and institutional risk management." />
+  <meta name="theme-color" content="#07090d" />
+  <meta property="og:title" content="AGENT WORLD — Institutional-Grade Bybit Trading Bot" />
+  <meta property="og:description" content="Multi-agent Bybit futures trading with full Telegram control, GARCH sizing, adaptive trailing stops and hard daily loss limits." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://gogi-eng.github.io/agent-world/" />
+  <meta property="og:image" content="https://gogi-eng.github.io/agent-world/logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AGENT WORLD — Institutional-Grade Bybit Trading Bot" />
+  <meta name="twitter:description" content="Multi-agent Bybit futures trading with Telegram control and institutional risk management." />
+  <meta name="twitter:image" content="https://gogi-eng.github.io/agent-world/logo.png" />
+  <link rel="canonical" href="https://gogi-eng.github.io/agent-world/" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤖</text></svg>" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { ink: "#07090d", panel: "#0b0f16", line: "#1b2430", accent: "#22c55e" },
+          fontFamily: { sans: ["ui-sans-serif", "system-ui", "-apple-system", "Segoe UI", "Roboto", "Arial", "sans-serif"] },
+          boxShadow: { glow: "0 0 70px -18px rgba(34,197,94,0.45)" },
+        },
+      },
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background-color: #07090d; }
+    ::selection { background: rgba(34,197,94,0.3); color: #fff; }
+    .anchor-offset { scroll-margin-top: 90px; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "AGENT WORLD",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Linux, macOS, Windows (Python)",
+    "description": "Production-ready multi-agent infrastructure for algorithmic trading of Bybit perpetual futures with full Telegram control and institutional risk management.",
+    "url": "https://gogi-eng.github.io/agent-world/",
+    "offers": {
+      "@type": "AggregateOffer",
+      "lowPrice": "99",
+      "highPrice": "1500",
+      "priceCurrency": "USD",
+      "offerCount": "3"
+    }
+  }
+  </script>
+</head>
+<body class="font-sans text-slate-200 antialiased">
+
+  <!-- Nav -->
+  <header class="sticky top-0 z-50 border-b border-white/5 bg-ink/90 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-3.5">
+      <a href="#" class="flex items-center gap-2.5">
+        <img src="logo.png" alt="AGENT WORLD logo" class="h-8 w-8 rounded-lg" />
+        <span class="text-sm font-semibold tracking-wide text-white">AGENT WORLD</span>
+      </a>
+      <nav class="hidden items-center gap-6 text-sm text-slate-400 sm:flex">
+        <a href="#features" class="transition hover:text-white">Features</a>
+        <a href="#results" class="transition hover:text-white">Results</a>
+        <a href="#pricing" class="transition hover:text-white">Pricing</a>
+        <a href="#faq" class="transition hover:text-white">FAQ</a>
+      </nav>
+      <a href="https://t.me/Taro_quantum_deal_bot" class="inline-flex items-center gap-2 rounded-full bg-emerald-500 px-4 py-2 text-sm font-semibold text-emerald-950 shadow-glow transition hover:bg-emerald-400">
+        Get the Bot
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="mx-auto max-w-6xl px-5 pt-16 sm:pt-24">
+    <div class="grid items-center gap-10 lg:grid-cols-2">
+      <div>
+        <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-emerald-400">Bybit + Telegram · Multi-Agent</p>
+        <h1 class="mt-4 text-4xl font-semibold leading-tight tracking-[-0.02em] text-white sm:text-5xl">
+          Institutional-grade crypto trading bots, controlled from Telegram
+        </h1>
+        <p class="mt-5 max-w-xl text-base leading-7 text-slate-400">
+          Production-ready multi-agent infrastructure for Bybit perpetual futures.
+          GARCH position sizing, adaptive trailing stops, hard daily loss limits —
+          and full control from an inline-keyboard Telegram panel.
+        </p>
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+          <a href="https://t.me/Taro_quantum_deal_bot" class="inline-flex items-center justify-center gap-2 rounded-full bg-emerald-500 px-6 py-3.5 text-base font-semibold text-emerald-950 shadow-glow transition hover:-translate-y-0.5 hover:bg-emerald-400">
+            Get the Bot →
+          </a>
+          <a href="#features" class="inline-flex items-center justify-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-6 py-3.5 text-base font-semibold text-slate-200 transition hover:border-white/20 hover:bg-white/[0.06]">
+            Explore features
+          </a>
+        </div>
+        <p class="mt-5 text-xs text-slate-500">
+          From 99 USDT · Full Python source · Telegram control panel
+        </p>
+      </div>
+      <div class="grid grid-cols-2 gap-3">
+        <img src="gallery/1.png" alt="Real closed trade — SKYAI1USDT Long 10x" class="rounded-2xl border border-white/10" loading="lazy" />
+        <img src="gallery/2.png" alt="Real closed trade — JELLYJELLUSDT Short 11x" class="rounded-2xl border border-white/10" loading="lazy" />
+        <img src="gallery/3.png" alt="Real closed trade — ONDROUSDT Short 22x" class="col-span-2 rounded-2xl border border-white/10" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Results / social proof -->
+  <section id="results" class="anchor-offset mx-auto max-w-6xl px-5 py-16 sm:py-24">
+    <div class="text-center">
+      <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-emerald-400">Real closed trades</p>
+      <h2 class="mt-3 text-3xl font-semibold tracking-[-0.02em] text-white sm:text-4xl">Results from the live bot</h2>
+      <p class="mx-auto mt-4 max-w-2xl text-sm leading-7 text-slate-400">
+        Examples of closed positions with the bot's risk engine active. These are
+        <span class="text-slate-300">selected examples, not typical results</span> —
+        high leverage carries a high risk of loss.
+      </p>
+    </div>
+    <div class="mt-10 grid gap-5 sm:grid-cols-3">
+      <figure class="overflow-hidden rounded-2xl border border-white/10 bg-panel/60">
+        <img src="gallery/1.png" alt="SKYAI1USDT Long 10x, +68.13% ROI" class="w-full" loading="lazy" />
+        <figcaption class="border-t border-white/5 px-4 py-3 text-xs text-slate-400">SKYAI1USDT · Long 10x · +68.13% ROI</figcaption>
+      </figure>
+      <figure class="overflow-hidden rounded-2xl border border-white/10 bg-panel/60">
+        <img src="gallery/2.png" alt="JELLYJELLUSDT Short 11x, +33.02% ROI" class="w-full" loading="lazy" />
+        <figcaption class="border-t border-white/5 px-4 py-3 text-xs text-slate-400">JELLYJELLUSDT · Short 11x · +33.02% ROI</figcaption>
+      </figure>
+      <figure class="overflow-hidden rounded-2xl border border-white/10 bg-panel/60">
+        <img src="gallery/3.png" alt="ONDROUSDT Short 22x, +27.16% ROI" class="w-full" loading="lazy" />
+        <figcaption class="border-t border-white/5 px-4 py-3 text-xs text-slate-400">ONDROUSDT · Short 22x · +27.16% ROI</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="anchor-offset border-t border-white/5 bg-panel/30">
+    <div class="mx-auto max-w-6xl px-5 py-16 sm:py-24">
+      <div class="text-center">
+        <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-emerald-400">What's inside</p>
+        <h2 class="mt-3 text-3xl font-semibold tracking-[-0.02em] text-white sm:text-4xl">Built like infrastructure, not a black box</h2>
+      </div>
+      <div class="mt-12 grid gap-5 sm:grid-cols-2">
+        <div class="rounded-2xl border border-white/10 bg-panel/60 p-6">
+          <h3 class="text-lg font-semibold text-white">🎛️ Full Telegram control</h3>
+          <p class="mt-3 text-sm leading-7 text-slate-400">
+            No text commands. Start/stop (kill switch), pick pairs and modes
+            (Scalp / Swing / SPIKE), adjust leverage (10x / 15x / 20x) and watch
+            positions, PnL and stats — all from inline keyboards.
+          </p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-panel/60 p-6">
+          <h3 class="text-lg font-semibold text-white">🛡️ Institutional risk management</h3>
+          <p class="mt-3 text-sm leading-7 text-slate-400">
+            GARCH position sizing by volatility regime (calm / normal / storm),
+            adaptive trailing stop, early breakeven, and hard daily loss limits
+            (USDT + %) that shut the bot down automatically.
+          </p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-panel/60 p-6">
+          <h3 class="text-lg font-semibold text-white">🧩 Modular multi-agent signals</h3>
+          <p class="mt-3 text-sm leading-7 text-slate-400">
+            A signal constructor: multi-agent consensus across timeframes, a
+            volatility scanner for coin selection, and external signal integration
+            via Telegram channel parsing or webhooks.
+          </p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-panel/60 p-6">
+          <h3 class="text-lg font-semibold text-white">📊 Analytics & self-learning</h3>
+          <p class="mt-3 text-sm leading-7 text-slate-400">
+            A "Missed Trades Lab" for what-if optimization, metrics export
+            (win rate, profit factor, max drawdown) and rotation logs — the
+            telemetry to actually improve a strategy.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="anchor-offset mx-auto max-w-6xl px-5 py-16 sm:py-24">
+    <div class="text-center">
+      <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-emerald-400">Pricing</p>
+      <h2 class="mt-3 text-3xl font-semibold tracking-[-0.02em] text-white sm:text-4xl">Choose a license</h2>
+    </div>
+    <div class="mt-12 grid gap-5 lg:grid-cols-3">
+      <div class="rounded-2xl border border-white/10 bg-panel/60 p-7">
+        <p class="text-sm font-semibold text-slate-300">Starter</p>
+        <div class="mt-4 flex items-end gap-2">
+          <span class="text-4xl font-semibold tracking-[-0.03em] text-white">99</span>
+          <span class="pb-1 text-sm text-slate-400">USDT</span>
+        </div>
+        <ul class="mt-6 space-y-3 text-sm text-slate-400">
+          <li>✓ Paper trading + signals</li>
+          <li>✓ View-only analytics</li>
+          <li>✓ Community support</li>
+        </ul>
+        <a href="https://t.me/Taro_quantum_deal_bot?start=starter" class="mt-7 inline-flex w-full items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] px-5 py-3.5 text-base font-semibold text-white transition hover:border-emerald-400/40 hover:bg-white/[0.08]">GET STARTER →</a>
+      </div>
+      <div class="relative rounded-2xl border border-emerald-400/30 bg-panel/80 p-7 shadow-glow">
+        <span class="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-emerald-500 px-3 py-1 text-[11px] font-semibold text-emerald-950">MOST POPULAR</span>
+        <p class="text-sm font-semibold text-slate-300">Pro</p>
+        <div class="mt-4 flex items-end gap-2">
+          <span class="text-4xl font-semibold tracking-[-0.03em] text-white">299</span>
+          <span class="pb-1 text-sm text-slate-400">USDT</span>
+        </div>
+        <ul class="mt-6 space-y-3 text-sm text-slate-400">
+          <li>✓ Full Python source</li>
+          <li>✓ Telegram control panel</li>
+          <li>✓ GARCH risk engine</li>
+          <li>✓ Live trading + 14 days support</li>
+        </ul>
+        <a href="https://t.me/Taro_quantum_deal_bot?start=pro" class="mt-7 inline-flex w-full items-center justify-center rounded-xl bg-emerald-500 px-5 py-4 text-base font-semibold text-emerald-950 transition hover:bg-emerald-400">BUY PRO →</a>
+      </div>
+      <div class="rounded-2xl border border-white/10 bg-panel/60 p-7">
+        <p class="text-sm font-semibold text-slate-300">Enterprise</p>
+        <div class="mt-4 flex items-end gap-2">
+          <span class="text-4xl font-semibold tracking-[-0.03em] text-white">1,500</span>
+          <span class="pb-1 text-sm text-slate-400">USDT+</span>
+        </div>
+        <ul class="mt-6 space-y-3 text-sm text-slate-400">
+          <li>✓ Everything in Pro</li>
+          <li>✓ White-label</li>
+          <li>✓ Custom strategies</li>
+          <li>✓ Priority support / SLA</li>
+        </ul>
+        <a href="https://t.me/Taro_quantum_deal_bot?start=enterprise" class="mt-7 inline-flex w-full items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] px-5 py-3.5 text-base font-semibold text-white transition hover:border-emerald-400/40 hover:bg-white/[0.08]">CONTACT SALES →</a>
+      </div>
+    </div>
+    <p class="mt-8 text-center text-xs text-slate-500">
+      Payment in USDT (ERC-20) · Delivery via Telegram
+    </p>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="anchor-offset mx-auto max-w-4xl px-5 py-16 sm:py-24">
+    <div class="text-center">
+      <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-emerald-400">FAQ</p>
+      <h2 class="mt-3 text-3xl font-semibold tracking-[-0.02em] text-white sm:text-4xl">Straight answers</h2>
+    </div>
+    <div class="mt-10 divide-y divide-white/5 overflow-hidden rounded-2xl border border-white/10 bg-panel/60">
+      <details class="group">
+        <summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-5 text-left text-sm font-semibold text-slate-200 transition hover:bg-white/[0.03] sm:text-base">Does this bot guarantee profits?<span class="text-slate-400">+</span></summary>
+        <div class="px-5 pb-5 text-sm leading-7 text-slate-400"><p>No. This is software infrastructure. The strategy must be calibrated by you. Past results do not guarantee future returns.</p></div>
+      </details>
+      <details class="group">
+        <summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-5 text-left text-sm font-semibold text-slate-200 transition hover:bg-white/[0.03] sm:text-base">Which exchange does it work with?<span class="text-slate-400">+</span></summary>
+        <div class="px-5 pb-5 text-sm leading-7 text-slate-400"><p>Bybit perpetual futures via CCXT. Easy to extend to other exchanges.</p></div>
+      </details>
+      <details class="group">
+        <summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-5 text-left text-sm font-semibold text-slate-200 transition hover:bg-white/[0.03] sm:text-base">Is my API key safe?<span class="text-slate-400">+</span></summary>
+        <div class="px-5 pb-5 text-sm leading-7 text-slate-400"><p>The code never requests withdrawal permissions. Use Trade+Read-only keys and test on Bybit testnet first.</p></div>
+      </details>
+      <details class="group">
+        <summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-5 text-left text-sm font-semibold text-slate-200 transition hover:bg-white/[0.03] sm:text-base">Can I resell the code?<span class="text-slate-400">+</span></summary>
+        <div class="px-5 pb-5 text-sm leading-7 text-slate-400"><p>No. You buy a usage license, not the IP. Resale is prohibited (white-label is available in Enterprise).</p></div>
+      </details>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/5">
+    <div class="mx-auto max-w-6xl px-5 py-10">
+      <div class="flex flex-col items-start justify-between gap-6 sm:flex-row">
+        <div>
+          <div class="flex items-center gap-2.5">
+            <img src="logo.png" alt="AGENT WORLD" class="h-7 w-7 rounded-lg" />
+            <span class="text-sm font-semibold text-white">AGENT WORLD</span>
+          </div>
+          <p class="mt-2 max-w-sm text-xs leading-6 text-slate-500">
+            Multi-agent Bybit trading infrastructure with Telegram control and
+            institutional-grade risk management.
+          </p>
+        </div>
+        <div class="text-xs text-slate-500">
+          <p class="text-slate-400">Contact</p>
+          <a href="https://t.me/Taro_quantum_deal_bot" class="mt-2 block text-slate-300 transition hover:text-emerald-300">Telegram: @Taro_quantum_deal_bot</a>
+        </div>
+      </div>
+      <div class="mt-8 border-t border-white/5 pt-6">
+        <p class="text-xs leading-6 text-slate-600">
+          Not financial advice. Trading perpetual futures with leverage involves a
+          substantial risk of loss. Backtest and past results do not guarantee future
+          returns. The screenshots above are selected examples, not typical results.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
